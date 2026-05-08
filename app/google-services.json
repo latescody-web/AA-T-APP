@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "38423915214",
+    "firebase_url": "https://agriassesment-default-rtdb.firebaseio.com",
+    "project_id": "agriassesment",
+    "storage_bucket": "agriassesment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38423915214:android:d29b9f07b56aa00cecfe9f",
+        "android_client_info": {
+          "package_name": "com.example.agriassesment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGVZZc5H2hMSAVIHkSjyaoG4RJlF7Q4ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
